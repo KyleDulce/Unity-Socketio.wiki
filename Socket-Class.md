@@ -4,7 +4,7 @@ namespace: KyleDulce.SocketIo
 This class represents a Socket Connect. For the socket to be functional, it must be created using the [SocketIo.establishSocketConnection]() method. 
 
 ## Constructors
-**Note: Do not use constructors, see [SocketIo.establishSocketConnection]()
+**Note: Do not use constructors, see [SocketIo.establishSocketConnection](https://github.com/KyleDulce/Unity-Socketio/wiki/SocketIo-Class#methods)
 
 Parameters  | Notes
 --- | --- 
@@ -25,7 +25,7 @@ disabled | boolean | **Note: Note currently used.** Used internally when removin
 
 Method name | Return Type | Parameters | Note
 --- | --- | --- | ---
-connect | Socket | () | Starts Connection to socket io server to ip that the socket has been assigned in [SocketIo.establishSocketConnection](). Returns itself for chaining methods.
+connect | Socket | () | Starts Connection to socket io server to ip that the socket has been assigned in [SocketIo.establishSocketConnection](https://github.com/KyleDulce/Unity-Socketio/wiki/SocketIo-Class#methods). Returns itself for chaining methods.
 open | Socket | () | Alias to connect(). See connect()
 disconnect | Socket | () | Disconnects Socket from the server. Returns itself for chaining methods.
 close | Socket | () | Alias to disconnect(). See disconnect().
