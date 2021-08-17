@@ -18,7 +18,7 @@ This library also allows you to build a multi platform application between Webgl
 ## Getting Started
 ### Supported Versions
 #### Unity Engine
-This project was developed and tested in the 2019.4.x LTS and 2020.3.x LTS editors using the Mono back-end and .NET 4.x (but .NET Standard 2.0 also works). 
+This project was developed and tested in the 2019.4.x LTS editor using the Mono back-end and .NET 4.x (but .NET Standard 2.0 also works). Note that 2020.x changes the WebGL Template. See [here](https://github.com/KyleDulce/Unity-Socketio/wiki/Making-SocketIo-Work-in-2020.x) for making it work in 2020.x.
 
 #### Socket.Io
 This project was developed and tested for Socket.Io client version [4.x](https://socket.io/docs/v4) but should also work with servers that uses the same protocol [(Protocol Version 5)](https://github.com/socketio/socket.io-protocol).
@@ -27,13 +27,14 @@ This project was developed and tested for Socket.Io client version [4.x](https:/
 Download the `Unity-SocketIO.unitypackage` from the [releases](https://github.com/KyleDulce/Unity-Socketio/releases/latest) page. Drag the package into your project in the Unity Editor. The project should auto import by the Unity Editor. 
 
 ## Usage
-The Documentation can be found [here]()
+The Documentation can be found in the [wiki](https://github.com/KyleDulce/Unity-Socketio/wiki/Documentation).
 
 When you work on the project to create a WebGl App, switch the platform to standalone to be able to test the project in the editor. Only switch to WebGl when you start building the project.
 
 **Important Note:** Include 
 `<script src="https://cdn.socket.io/4.0.0/socket.io.js"></script>`
 to the head of your HTML document after you build the WebGl app or else it will not work!. No additional actions are needed for a standalone app.
+You can also make these changes inside a WebGl Template. See [here](https://docs.unity3d.com/Manual/webgl-templates.html) for information.
 
 ### Demo
 Demo.cs
