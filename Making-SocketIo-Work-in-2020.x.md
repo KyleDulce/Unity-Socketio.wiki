@@ -1,4 +1,4 @@
-In 2020.x. the WebGl html file template changes. Follow these steps after building to make it work. 
+In 2020.x. the WebGl html file template changes. Follow these steps after building to make it work. You can also make these changes inside a WebGl Template. See [here](https://docs.unity3d.com/Manual/webgl-templates.html) for information.
 
 1. Navigate to the build files of the project. Find `index.html` and edit the file. 
 2. Add `<script src="https://cdn.socket.io/4.0.0/socket.io.js"></script>` per normal in the head of the document.
